@@ -90,11 +90,11 @@ I prefer to join the work team and the project completely, so I would like to re
             <tr>
                 <td>
                     <b>Contacts: </b> kwynto@mail.ru <br>
-                    <b>or: </b> https://max.ru/u/f9LHodD0cOJ_9xSyCRxO2nD2K3FhnNgzc0DfpTOYwKnxQNtgPQPvWh7qPKg
+                    <b>or: </b> https://clck.ru/3WrFsr
                 </td>
                 <td>
                     <b>Контакты: </b> kwynto@mail.ru <br>
-                    <b>или: </b> https://max.ru/u/f9LHodD0cOJ_9xSyCRxO2nD2K3FhnNgzc0DfpTOYwKnxQNtgPQPvWh7qPKg
+                    <b>или: </b> https://clck.ru/3WrFsr
                 </td>
             </tr>
             <tr>
