@@ -1,4 +1,4 @@
-
+<!---
 <div align="center">
     <table>
         <tbody align="center">
@@ -130,3 +130,4 @@ If you wish, you can pay for my consultation at<br><br> <b>bc1qpkmksulp55fvaeujm
         </tbody>
     </table>
 </div>
+--->
